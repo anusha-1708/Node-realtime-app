@@ -1,0 +1,24 @@
+{
+  "entryFile": "src/server.ts",
+  "noImplicitAdditionalProperties": "throw-on-extras",
+  "controllerPathGlobs": ["src/modules/**/*controller.ts"],
+  "routes": {
+    "routesDir": "src/generated",
+    "middleware": "express",
+    "iocModule": "",
+    "esm": true
+  },
+  "spec": {
+    "outputDirectory": "src/generated",
+    "specVersion": 3,
+    "info": {
+      "title": "Multi-tenant Assessment API",
+      "version": "1.0.0"
+    },
+    "servers": [
+      {
+        "url": "http://localhost:5000"
+      }
+    ]
+  }
+}

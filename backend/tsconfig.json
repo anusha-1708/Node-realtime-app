@@ -1,0 +1,42 @@
+{
+  "compilerOptions": {
+    // 1. Mandatory for class-validator / class-transformer decorators
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+
+    // 2. Adjust for your Express build output
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    // Environment Settings
+    "module": "nodenext",
+    "moduleResolution": "nodenext", 
+    "target": "esnext",
+    
+    // 3. Ensure Node typings are present
+    "lib": ["esnext"],
+    "types": ["node"],
+
+    // Other Outputs
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    // Stricter Typechecking Options
+    "noUncheckedIndexedAccess": true,
+    
+    // 4. Set to false or remove for class-validator compatibility
+    "strictPropertyInitialization": false,
+    
+    // 5. Must be commented out or removed when using emitDecoratorMetadata
+    // "verbatimModuleSyntax": true, 
+
+    // Recommended Options
+    "strict": true,
+    "jsx": "react-jsx",
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true
+  }
+}
